@@ -1,4 +1,9 @@
-# Honey - Opencode AI Development Environment
+# 🍯 Honey - Your Opencode AI Development Environment
+
+> **Current Location**: `C:\Users\HP\OneDrive\Documents\Workspace\HONEY`  
+> **Environment**: Windows + Git ✅  
+> **AI Model**: Qwen 3.5 9b 16k (via Ollama)  
+> **Last Updated**: December 26, 2026
 
 ## Overview
 
@@ -6,7 +11,7 @@ This project provides a complete setup for using Opencode with local Ollama AI m
 
 ---
 
-## Step-by-Step Setup Guide
+## 🚀 Quick Start
 
 ### Step 1: Install Latest Ollama
 
@@ -60,7 +65,7 @@ ollama serve
 In a **new terminal window**, activate your virtual environment (if needed) and run:
 
 ```powershell
-cd C:\Users\HP\umasankar\Honey
+cd C:\Users\HP\OneDrive\Documents\Workspace\HONEY
 opencode
 ```
 
@@ -85,7 +90,7 @@ $filePath = Join-Path $startupFolder "Honey_AI_Startup.bat"
 REM Auto-start Opencode AI Assistant
 start "" cmd /c "ollama serve"
 timeout /t 10 /nobreak >nul
-cd /d "C:\Users\HP\umasankar\Honey"
+cd /d "C:\Users\HP\OneDrive\Documents\Workspace\HONEY"
 opencode
 "@ | Out-File -FilePath $filePath -Encoding UTF8
 
@@ -113,7 +118,7 @@ REM Wait a few seconds for Ollama to start
 timeout /t 15 /nobreak >nul
 
 REM Navigate to project directory
-cd /d "C:\Users\HP\umasankar\Honey"
+cd /d "C:\Users\HP\OneDrive\Documents\Workspace\HONEY"
 
 REM Start Opencode in current terminal
 opencode
@@ -137,7 +142,7 @@ This will:
 ollama serve
 
 # Terminal 2 - Work on projects
-cd C:\Users\HP\umasankar\Honey
+cd C:\Users\HP\OneDrive\Documents\Workspace\HONEY
 opencode
 ```
 
@@ -210,18 +215,14 @@ opencode
 
 ---
 
-## About Honey
+## About 🍯 Honey
 
 When interacting with this system, you are talking to **Honey**. 
 
 Your identity statement: *"Your name is Honey. When asked who you are, say you are Honey."*
 
-Add the following line to `AGENTS.md` when working in the project:
-```powershell
-Add-Content "C:\Users\HP\umasankar\Honey\AGENTS.md" "Your name is Honey. When asked who you are, say you are Honey."
-```
-
 ---
 
-*Setup completed on: December 26, 2026*
-*Model: Qwen 3.5 9b 16k via Ollama*
+*📅 Setup completed on: December 26, 2026*  
+*🤖 AI Model: Qwen 3.5 9b 16k via Ollama*  
+*📂 Working directory: `C:\Users\HP\OneDrive\Documents\Workspace\HONEY`*
